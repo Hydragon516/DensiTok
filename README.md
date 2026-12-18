@@ -4,6 +4,8 @@
 
 ### Making Feed-Forward 3D Gaussian Splatting See More Views Than It Is Given
 
+**ICLR 2027**
+
 [**Minhyeok Lee**](https://hydragon.co.kr/)<sup>1\*</sup> &nbsp;·&nbsp;
 [**Jungho Lee**](https://jho-yonsei.github.io/)<sup>2\*</sup> &nbsp;·&nbsp;
 [**Minseok Kang**](https://minseokii.github.io/)<sup>1</sup> &nbsp;·&nbsp;
@@ -35,6 +37,7 @@
 
 ## 📢 News
 
+- **[2026.12]** 🎉 DensiTok is accepted to **ICLR 2027**.
 - **[2026.10]** The paper is out on [arXiv](https://arxiv.org/abs/2610.07958), and the [project page](https://hydragon.co.kr/DensiTok/) is live.
 - 🚧 Code and pretrained models are **coming soon**. Watch or star this repository to get notified.
 
@@ -71,12 +74,13 @@ Coming soon.
 If you find DensiTok useful in your research, please consider citing:
 
 ```bibtex
-@article{lee2026densitok,
-  title   = {{DensiTok}: Making Feed-Forward {3D} {Gaussian}
-             Splatting See More Views Than It Is Given},
-  author  = {Lee, Minhyeok and Lee, Jungho and Kang, Minseok and
-             Choi, Heeseung and Kim, Ig-Jae and Lee, Sangyoun},
-  journal = {arXiv preprint arXiv:2610.07958},
-  year    = {2026}
+@inproceedings{lee2027densitok,
+  title     = {{DensiTok}: Making Feed-Forward {3D} {Gaussian}
+               Splatting See More Views Than It Is Given},
+  author    = {Lee, Minhyeok and Lee, Jungho and Kang, Minseok and
+               Choi, Heeseung and Kim, Ig-Jae and Lee, Sangyoun},
+  booktitle = {International Conference on Learning
+               Representations (ICLR)},
+  year      = {2027}
 }
 ```
